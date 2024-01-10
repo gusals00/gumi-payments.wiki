@@ -38,7 +38,7 @@ UUID는 36자리
 <img width="1002" alt="스크린샷 2024-01-10 오후 4 51 23" src="https://github.com/gusals00/gumi-payments/assets/76422685/a715a28c-7a06-4a41-8128-a44f24cc33ff">
 
 
-# API 키 테스크
+# API 키 발급 테스크
 <br>
 
 <details>
@@ -100,11 +100,17 @@ UUID는 36자리
 <br>
 <br>
 
-# API 키 event storming
+# API 키 발급 event storming
 ![스크린샷 2023-12-10 오후 9 36 34](https://github.com/gusals00/gumi-payments/assets/76422685/90b57196-93fe-4408-bd4a-979e3c8f15a5)
 
 <br>
 <br>
 
-# API 키 협력 다이어그램
+# API 키 발급 협력 다이어그램
 <img width="1318" alt="스크린샷 2023-12-11 오후 10 18 14" src="https://github.com/gusals00/gumi-payments/assets/76422685/91982e7f-34f5-4739-96cf-b58ec0380b38">
+
+# API 키 발급 인수조건
+**API 키 발급**
+
+- API 키 발급 요청자가 API 키 발급 요청 시, API 키를 발급한다.
+- API키 발급 조건을 만족하지 못하면 API키를 발급하지 않고 발급 조건이 올바르지 않다는 예외를 전달
