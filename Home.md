@@ -1,1 +1,3 @@
-Welcome to the gumi-payments wiki!
+# 구미 페이먼츠 문서
+
+- erd
