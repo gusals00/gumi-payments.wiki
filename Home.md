@@ -11,6 +11,8 @@
 - [23.11](https://github.com/gusals00/gumi-payments/wiki/11%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
 - [23.12](https://github.com/gusals00/gumi-payments/wiki/12%EC%9B%94-%ED%9A%8C%EC%9D%98-%EB%82%B4%EC%9A%A9)
 - [24.01](https://github.com/gusals00/gumi-payments/wiki/1%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
+- [24.02](https://github.com/gusals00/gumi-payments/wiki/2%EC%9B%94-%ED%9A%8C%EC%9D%98%EB%82%B4%EC%9A%A9)
+
 
 ## 기능별 문서
 **로그인 가입처리**
