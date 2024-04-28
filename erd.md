@@ -1,1 +1,1 @@
-![gumi payments](https://github.com/gusals00/gumi-payments/assets/76422685/0f85e65e-fc26-4bce-860a-40cbff097c6c)
+![image](https://github.com/gusals00/gumi-payments/assets/87007552/935eed58-67d3-4090-b612-b06396808ed4)
