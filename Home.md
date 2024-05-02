@@ -23,3 +23,5 @@
 - [API 키 재발급(실서비스용, 테스트용)](https://github.com/gusals00/gumi-payments/wiki/API%ED%82%A4-%EC%9E%AC%EB%B0%9C%EA%B8%89(%EC%8B%A4%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9A%A9,%ED%85%8C%EC%8A%A4%ED%8A%B8%EC%9A%A9))
 - [API 키 갱신(실서비스용)](https://github.com/gusals00/gumi-payments/wiki/API%ED%82%A4-%EA%B0%B1%EC%8B%A0(%EC%8B%A4%EC%84%9C%EB%B9%84%EC%8A%A4%EC%9A%A9))
 
+**결제**
+- [결제](https://github.com/gusals00/gumi-payments/wiki/%EA%B2%B0%EC%A0%9C)
